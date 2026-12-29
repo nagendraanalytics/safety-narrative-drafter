@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src https://*.workers.dev; base-uri 'none'; form-action 'none'">
 <title>Safety narrative drafter</title><meta name="description" content="Draft a serious adverse event narrative from case details, with a timeline, causality scores and a completeness check.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23efe9e0'/%3E%3Cpath d='M6 6h13l7 7v13H6z' fill='%23fff' stroke='%23241f19' stroke-width='2'/%3E%3Cpath d='M19 6v7h7' fill='none' stroke='%23241f19' stroke-width='2'/%3E%3Cpath d='M10 18h12M10 22h8' stroke='%2385271c' stroke-width='2'/%3E%3C/svg%3E">
 <style>
@@ -26,6 +26,7 @@ input[type=text],input[type=date],select,textarea{width:100%;min-width:0;min-hei
 .ch{margin-top:14px}.ch svg{display:block;width:100%;height:auto}.ch text{fill:var(--soft);font-size:12.5px}.ch text.s{fill:var(--ink);font-weight:600}
 .qs{display:grid;gap:8px;margin-top:12px}.q{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;padding:7px 10px;border:1px solid var(--line);border-radius:3px;font-size:.9375rem}.q .seg{display:inline-flex;border:1px solid var(--soft);border-radius:3px;overflow:hidden}.q .seg button{border:0;background:var(--card);padding:4px 11px;min-height:32px;font-size:.875rem}.q .seg button[aria-pressed=true]{background:var(--ac2);color:#fff}.q .pts{min-width:30px;text-align:right;font-weight:600;font-family:ui-monospace,Menlo,monospace}
 .list{display:grid;gap:7px;margin-top:12px}.item{display:grid;grid-template-columns:20px 1fr;gap:9px;align-items:start;padding:8px 10px;border:1px solid var(--line);border-radius:3px;font-size:.9375rem}.item.no{border-color:color-mix(in srgb,var(--bad) 40%,var(--line));background:color-mix(in srgb,var(--bad) 5%,transparent)}.item.no i{color:var(--bad)}.item.yes i{color:var(--ok)}.item i{font-style:normal}
+.ai{border:1px dashed var(--ac2);border-radius:4px;padding:14px 16px;margin-top:14px}.ai .row{margin-top:10px}.out{border-left:4px solid var(--ac2)}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:12px}
 footer{padding-bottom:36px;color:var(--soft);font-size:.875rem}footer p{max-width:94ch;margin-top:8px}
 @media(max-width:860px){main,footer{padding:0 14px}section{padding:18px 14px}.hero{grid-template-columns:1fr;gap:8px}.duo{grid-template-columns:1fr}.set .wide{grid-column:span 1}.q{grid-template-columns:1fr;gap:6px}th,td{padding:6px 7px;font-size:.875rem}table{min-width:420px}}

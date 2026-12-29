@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src https://*.workers.dev; base-uri 'none'; form-action 'none'">
 <title>Safety narrative drafter</title><meta name="description" content="Draft a serious adverse event narrative from case details, with a timeline, causality scores and a completeness check.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23efe9e0'/%3E%3Cpath d='M6 6h13l7 7v13H6z' fill='%23fff' stroke='%23241f19' stroke-width='2'/%3E%3Cpath d='M19 6v7h7' fill='none' stroke='%23241f19' stroke-width='2'/%3E%3Cpath d='M10 18h12M10 22h8' stroke='%2385271c' stroke-width='2'/%3E%3C/svg%3E">
 <style>
@@ -26,6 +26,7 @@ input[type=text],input[type=date],select,textarea{width:100%;min-width:0;min-hei
 .ch{margin-top:14px}.ch svg{display:block;width:100%;height:auto}.ch text{fill:var(--soft);font-size:12.5px}.ch text.s{fill:var(--ink);font-weight:600}
 .qs{display:grid;gap:8px;margin-top:12px}.q{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;padding:7px 10px;border:1px solid var(--line);border-radius:3px;font-size:.9375rem}.q .seg{display:inline-flex;border:1px solid var(--soft);border-radius:3px;overflow:hidden}.q .seg button{border:0;background:var(--card);padding:4px 11px;min-height:32px;font-size:.875rem}.q .seg button[aria-pressed=true]{background:var(--ac2);color:#fff}.q .pts{min-width:30px;text-align:right;font-weight:600;font-family:ui-monospace,Menlo,monospace}
 .list{display:grid;gap:7px;margin-top:12px}.item{display:grid;grid-template-columns:20px 1fr;gap:9px;align-items:start;padding:8px 10px;border:1px solid var(--line);border-radius:3px;font-size:.9375rem}.item.no{border-color:color-mix(in srgb,var(--bad) 40%,var(--line));background:color-mix(in srgb,var(--bad) 5%,transparent)}.item.no i{color:var(--bad)}.item.yes i{color:var(--ok)}.item i{font-style:normal}
+.ai{border:1px dashed var(--ac2);border-radius:4px;padding:14px 16px;margin-top:14px}.ai .row{margin-top:10px}.out{border-left:4px solid var(--ac2)}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:12px}
 footer{padding-bottom:36px;color:var(--soft);font-size:.875rem}footer p{max-width:94ch;margin-top:8px}
 @media(max-width:860px){main,footer{padding:0 14px}section{padding:18px 14px}.hero{grid-template-columns:1fr;gap:8px}.duo{grid-template-columns:1fr}.set .wide{grid-column:span 1}.q{grid-template-columns:1fr;gap:6px}th,td{padding:6px 7px;font-size:.875rem}table{min-width:420px}}
@@ -185,14 +186,16 @@ const EX = { caseId: "2026-000123", study: "ABC-301", patientId: "0104-007", age
 const BLANK = () => Object.fromEntries(Object.keys(EX).map((k) => [k, k === "serious" ? [] : k === "outcome" ? "unknown" : k === "action" ? "unknown" : k === "dechallenge" || k === "rechallenge" ? "notDone" : ""]));
 const NAR0 = { previous: "y", afterDrug: "y", dechallenge: "y", rechallenge: "u", otherCause: "n", placebo: "u", toxic: "u", doseRelated: "u", pastExposure: "n", objective: "y" };
 const WHO0 = { timing: "plausible", otherCause: "no", dechallenge: "improved", rechallenge: "notDone", known: true, levels: true, enough: true };
-const BASE = () => ({ c: { ...EX, serious: [...EX.serious] }, nar: { ...NAR0 }, who: { ...WHO0 }, table: "", tab: "one" });
+const BASE = () => ({ c: { ...EX, serious: [...EX.serious] }, nar: { ...NAR0 }, who: { ...WHO0 }, table: "", tab: "one", worker: "", agreed: false, model: "claude-sonnet-5-6" });
 const clean = (o) => { const s = BASE(); if (o.c && typeof o.c === "object") for (const k of Object.keys(EX)) { if (k === "serious") { if (Array.isArray(o.c.serious)) s.c.serious = o.c.serious.filter((x) => SERIOUS.some((q) => q[0] === x)); } else if (typeof o.c[k] === "string") s.c[k] = o.c[k].slice(0, 2000); }
   if (o.nar && typeof o.nar === "object") for (const q of NARANJO) if (["y", "n", "u"].includes(o.nar[q.id])) s.nar[q.id] = o.nar[q.id];
   if (o.who && typeof o.who === "object") for (const k in WHO0) if (typeof o.who[k] === typeof WHO0[k]) s.who[k] = o.who[k];
-  if (typeof o.table === "string") s.table = o.table.slice(0, 100000); if (o.tab === "one" || o.tab === "many") s.tab = o.tab; return s; };
+  if (typeof o.table === "string") s.table = o.table.slice(0, 100000); if (o.tab === "one" || o.tab === "many") s.tab = o.tab;
+  if (typeof o.worker === "string") s.worker = o.worker.slice(0, 300); s.agreed = o.agreed === true; if (["claude-haiku-5-5", "claude-sonnet-5-6", "claude-opus-5-6"].includes(o.model)) s.model = o.model; return s; };
 let S; try { S = clean(JSON.parse(localStorage.getItem(KEY)) || {}); } catch { S = BASE(); }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* private window */ } };
 let view = null, timer = 0;
+const F2 = (k, label, hint) => `<label class="wide"><b>${X(label)}</b><small>${X(hint)}</small><input type="text" data-f="${k}" id="i-${k}" value="${X(S[k])}" autocomplete="off" spellcheck="false"></label>`;
 const F = (k, label, hint, type = "text", wide = false) => `<label class="${wide ? "wide" : ""}"><b>${X(label)}</b><small>${X(hint)}</small>${type === "area" ? `<textarea data-c="${k}" id="i-${k}" autocomplete="off">${X(S.c[k])}</textarea>` : `<input type="${type}" data-c="${k}" id="i-${k}" value="${X(S.c[k])}" autocomplete="off">`}</label>`;
 const SEL = (k, label, hint, opts) => `<label><b>${X(label)}</b><small>${X(hint)}</small><select data-c="${k}" id="i-${k}">${opts.map(([v, t]) => `<option value="${v}" ${S.c[k] === v ? "selected" : ""}>${X(t)}</option>`).join("")}</select></label>`;
 
@@ -213,7 +216,13 @@ function page() {
   <p class="err" id="err" role="alert"></p>
   <div class="row"><button class="btn" data-a="example">Put the example back</button><button class="btn" data-a="blank">Empty the form</button></div></section>
   <section><h2>The narrative</h2><p class="soft">Built from the fields above. Read every line and correct it.</p><div class="narr" id="narr"></div>
-  <div class="row"><button class="btn" data-a="copy">Copy the narrative</button><button class="btn" data-a="copyall">Copy everything</button><span id="said" role="status" class="soft"></span></div></section>
+  <div class="row"><button class="btn" data-a="copy">Copy the narrative</button><button class="btn" data-a="copyall">Copy everything</button><span id="said" role="status" class="soft"></span></div>
+  <div class="ai"><b>Improve the wording with a model (optional)</b>
+  <p class="sm soft" style="margin-top:4px">Off unless you set this up. Everything above works without it. When you press a button here, the text is sent to your own Cloudflare worker, which calls the Anthropic API with your key. Never send real patient data.</p>
+  <div class="set" style="margin-top:10px">${F2("worker", "Worker address", "Such as https://clinical-text-worker.your-name.workers.dev")}<label><b>Model</b><small>Dearer models write better</small><select data-f="model" id="i-model">${[["claude-haiku-5-5", "Haiku, cheapest"], ["claude-sonnet-5-6", "Sonnet, balanced"], ["claude-opus-5-6", "Opus, best"]].map(([v, t]) => `<option value="${v}" ${S.model === v ? "selected" : ""}>${t}</option>`).join("")}</select></label></div>
+  <div class="ticks" style="margin-top:10px"><label><input type="checkbox" id="agreed" ${S.agreed ? "checked" : ""}>I understand the text leaves this page, and none of it is real patient data</label></div>
+  <div class="row"><button class="btn" data-a="ai" data-task="narrative" ${S.worker.trim() && S.agreed ? "" : "disabled"}>Improve the narrative</button><button class="btn" data-a="ai" data-task="queries" ${S.worker.trim() && S.agreed ? "" : "disabled"}>Write the follow-up questions</button><span id="aisaid" class="soft sm" role="status"></span></div>
+  <div id="aiout"></div></div></section>
   <section><h2>The case as a timeline</h2><div class="ch" id="tl"></div><div class="tw" id="tlt"></div></section>
   <section><h2>How likely is the drug to be the cause</h2><p class="soft">Two standard methods. Both are aids to judgement, not answers.</p>
   <div class="duo"><div><h3 style="margin-top:0">Naranjo</h3><div class="qs" id="nq"></div><p id="nscore" style="margin-top:12px"></p></div>
@@ -306,10 +315,30 @@ function everything() {
     q.length ? "FOLLOW-UP QUESTIONS" : "FOLLOW-UP: none", ...q.map((x, i) => `${i + 1}. ${x}`), "",
     "Drafted by a proof-of-concept tool. A qualified reviewer must check and approve it."].join("\n");
 }
+async function askModel(task, btn) {
+  if (!S.worker.trim() || !S.agreed) return;
+  const text = task === "queries" ? `${narrative(S.c)}\n\nMissing or unclear:\n${queries(S.c).map((q, i) => `${i + 1}. ${q}`).join("\n") || "nothing noted"}` : narrative(S.c);
+  const url = S.worker.trim().replace(/\/+$/, "");
+  $("#aisaid").textContent = "Asking the model…"; $("#aiout").innerHTML = "";
+  document.querySelectorAll("[data-a=ai]").forEach((x) => { x.disabled = true; });
+  const stop = new AbortController(), timer2 = setTimeout(() => stop.abort(), 60000);
+  try {
+    const res = await fetch(url, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ task, text, model: S.model }), signal: stop.signal });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok || !data.text) { $("#aisaid").textContent = data.error || `The worker answered with ${res.status}.`; return; }
+    $("#aisaid").textContent = `Done${data.usage ? ` · ${data.usage.input_tokens + data.usage.output_tokens} tokens` : ""}${data.used ? ` · ${data.used} of ${data.cap} today` : ""}.`;
+    $("#aiout").innerHTML = `<div class="narr out" id="aitext"></div><div class="row"><button class="btn" data-a="useAi">Put this above</button><button class="btn" data-a="copyAi">Copy it</button></div><p class="sm soft" style="margin-top:8px">A model wrote this. Check every fact against the fields before you use it.</p>`;
+    $("#aitext").textContent = data.text;
+  } catch (err) {
+    $("#aisaid").textContent = stop.signal.aborted ? "The worker took too long." : "Could not reach the worker. Check the address.";
+  } finally { clearTimeout(timer2); document.querySelectorAll("[data-a=ai]").forEach((x) => { x.disabled = !(S.worker.trim() && S.agreed); }); }
+}
 const M = $("#main"), soon = (ms = 220) => { clearTimeout(timer); timer = setTimeout(run, ms); };
 M.addEventListener("input", (ev) => { const t = ev.target;
-  if (t.id === "table") { S.table = t.value; soon(300); } else if (t.dataset.c) { S.c[t.dataset.c] = t.value; soon(); } });
+  if (t.id === "table") { S.table = t.value; soon(300); } else if (t.dataset.f) { S[t.dataset.f] = t.value; save(); const on = S.worker.trim() && S.agreed; document.querySelectorAll("[data-a=ai]").forEach((b) => { b.disabled = !on; }); } else if (t.dataset.c) { S.c[t.dataset.c] = t.value; soon(); } });
 M.addEventListener("change", (ev) => { const t = ev.target;
+  if (t.id === "agreed") { S.agreed = t.checked; save(); document.querySelectorAll("[data-a=ai]").forEach((b) => { b.disabled = !(S.worker.trim() && S.agreed); }); return; }
+  if (t.dataset.f) { S[t.dataset.f] = t.value; save(); return; }
   if (t.dataset.s) { const k = t.dataset.s; S.c.serious = t.checked ? [...new Set([...S.c.serious, k])] : S.c.serious.filter((x) => x !== k); soon(40); }
   else if (t.dataset.w) { const v = t.value; S.who[t.dataset.w] = v === "true" ? true : v === "false" ? false : v; soon(40); }
   else if (t.dataset.c === "outcome" || t.dataset.c === "sex") { S.c[t.dataset.c] = t.value; page(); }
@@ -325,6 +354,9 @@ M.addEventListener("click", (ev) => { const b = ev.target.closest("button"); if 
   if (a === "copy") copy(narrative(S.c));
   if (a === "copyall") copy(everything());
   if (a === "copyBatch") copy((view.rows || []).map((c) => `${c.caseId.trim() || "case"}\n${narrative(c)}`).join("\n\n"));
+  if (a === "ai") askModel(b.dataset.task, b);
+  if (a === "useAi") { const el = $("#aitext"); if (el) { $("#narr").textContent = el.textContent; $("#aisaid").textContent = "Put above. The fields have not changed, so editing one will bring the draft back."; } }
+  if (a === "copyAi") { const el = $("#aitext"); copy(el ? el.textContent : ""); }
 });
 let wd = innerWidth; addEventListener("resize", () => { if ((wd > 760) !== (innerWidth > 760) && S.tab === "one" && view) drawTimeline(); wd = innerWidth; });
 page();
