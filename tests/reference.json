@@ -1,0 +1,8025 @@
+{
+ "days": [
+  [
+   "2026-03-10",
+   "2026-05-28",
+   79
+  ],
+  [
+   "2024-02-28",
+   "2024-03-01",
+   2
+  ],
+  [
+   "2023-02-28",
+   "2023-03-01",
+   1
+  ],
+  [
+   "2025-12-31",
+   "2026-01-01",
+   1
+  ],
+  [
+   "2026-01-01",
+   "2026-12-31",
+   364
+  ],
+  [
+   "2026-05-28",
+   "2026-05-28",
+   0
+  ],
+  [
+   "2026-06-09",
+   "2026-05-28",
+   -12
+  ],
+  [
+   "2020-02-29",
+   "2021-02-28",
+   365
+  ]
+ ],
+ "studyDay": [
+  [
+   "2026-03-10",
+   "2026-05-28",
+   80
+  ],
+  [
+   "2024-02-28",
+   "2024-03-01",
+   3
+  ],
+  [
+   "2023-02-28",
+   "2023-03-01",
+   2
+  ],
+  [
+   "2025-12-31",
+   "2026-01-01",
+   2
+  ],
+  [
+   "2026-01-01",
+   "2026-12-31",
+   365
+  ],
+  [
+   "2026-05-28",
+   "2026-05-28",
+   1
+  ],
+  [
+   "2026-06-09",
+   "2026-05-28",
+   -12
+  ],
+  [
+   "2020-02-29",
+   "2021-02-28",
+   366
+  ]
+ ],
+ "badDates": [
+  "2026-02-30",
+  "2026-13-01",
+  "26-01-01",
+  "2026-1-1",
+  "",
+  "today",
+  "2026-00-10",
+  "1899-01-01"
+ ],
+ "naranjo": [
+  {
+   "answers": {
+    "previous": "n",
+    "afterDrug": "y",
+    "dechallenge": "n",
+    "rechallenge": "u",
+    "otherCause": "y",
+    "placebo": "y",
+    "toxic": "u",
+    "doseRelated": "y",
+    "pastExposure": "n",
+    "objective": "u"
+   },
+   "total": 1,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "u",
+    "dechallenge": "y",
+    "rechallenge": "y",
+    "otherCause": "y",
+    "placebo": "n",
+    "toxic": "n",
+    "doseRelated": "y",
+    "pastExposure": "y",
+    "objective": "y"
+   },
+   "total": 7,
+   "label": "Probable"
+  },
+  {
+   "answers": {
+    "previous": "u",
+    "afterDrug": "n",
+    "dechallenge": "y",
+    "rechallenge": "u",
+    "otherCause": "y",
+    "placebo": "y",
+    "toxic": "u",
+    "doseRelated": "u",
+    "pastExposure": "u",
+    "objective": "y"
+   },
+   "total": -1,
+   "label": "Doubtful"
+  },
+  {
+   "answers": {
+    "previous": "u",
+    "afterDrug": "u",
+    "dechallenge": "n",
+    "rechallenge": "y",
+    "otherCause": "y",
+    "placebo": "y",
+    "toxic": "u",
+    "doseRelated": "y",
+    "pastExposure": "n",
+    "objective": "n"
+   },
+   "total": 1,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "u",
+    "dechallenge": "y",
+    "rechallenge": "u",
+    "otherCause": "n",
+    "placebo": "u",
+    "toxic": "u",
+    "doseRelated": "y",
+    "pastExposure": "y",
+    "objective": "u"
+   },
+   "total": 6,
+   "label": "Probable"
+  },
+  {
+   "answers": {
+    "previous": "u",
+    "afterDrug": "u",
+    "dechallenge": "y",
+    "rechallenge": "n",
+    "otherCause": "y",
+    "placebo": "u",
+    "toxic": "u",
+    "doseRelated": "y",
+    "pastExposure": "u",
+    "objective": "y"
+   },
+   "total": 1,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "u",
+    "afterDrug": "y",
+    "dechallenge": "n",
+    "rechallenge": "u",
+    "otherCause": "u",
+    "placebo": "n",
+    "toxic": "n",
+    "doseRelated": "n",
+    "pastExposure": "u",
+    "objective": "n"
+   },
+   "total": 3,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "n",
+    "afterDrug": "n",
+    "dechallenge": "y",
+    "rechallenge": "y",
+    "otherCause": "u",
+    "placebo": "y",
+    "toxic": "y",
+    "doseRelated": "u",
+    "pastExposure": "n",
+    "objective": "u"
+   },
+   "total": 2,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "n",
+    "afterDrug": "n",
+    "dechallenge": "u",
+    "rechallenge": "n",
+    "otherCause": "n",
+    "placebo": "u",
+    "toxic": "y",
+    "doseRelated": "y",
+    "pastExposure": "u",
+    "objective": "n"
+   },
+   "total": 2,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "n",
+    "dechallenge": "y",
+    "rechallenge": "n",
+    "otherCause": "n",
+    "placebo": "y",
+    "toxic": "u",
+    "doseRelated": "y",
+    "pastExposure": "u",
+    "objective": "u"
+   },
+   "total": 2,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "n",
+    "afterDrug": "n",
+    "dechallenge": "u",
+    "rechallenge": "n",
+    "otherCause": "u",
+    "placebo": "n",
+    "toxic": "u",
+    "doseRelated": "n",
+    "pastExposure": "y",
+    "objective": "y"
+   },
+   "total": 1,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "n",
+    "afterDrug": "n",
+    "dechallenge": "u",
+    "rechallenge": "u",
+    "otherCause": "y",
+    "placebo": "y",
+    "toxic": "u",
+    "doseRelated": "u",
+    "pastExposure": "n",
+    "objective": "u"
+   },
+   "total": -3,
+   "label": "Doubtful"
+  },
+  {
+   "answers": {
+    "previous": "u",
+    "afterDrug": "u",
+    "dechallenge": "n",
+    "rechallenge": "n",
+    "otherCause": "u",
+    "placebo": "n",
+    "toxic": "u",
+    "doseRelated": "n",
+    "pastExposure": "y",
+    "objective": "n"
+   },
+   "total": 1,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "n",
+    "afterDrug": "y",
+    "dechallenge": "u",
+    "rechallenge": "y",
+    "otherCause": "n",
+    "placebo": "y",
+    "toxic": "y",
+    "doseRelated": "n",
+    "pastExposure": "y",
+    "objective": "u"
+   },
+   "total": 7,
+   "label": "Probable"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "n",
+    "dechallenge": "n",
+    "rechallenge": "n",
+    "otherCause": "y",
+    "placebo": "y",
+    "toxic": "n",
+    "doseRelated": "n",
+    "pastExposure": "u",
+    "objective": "n"
+   },
+   "total": -3,
+   "label": "Doubtful"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "n",
+    "dechallenge": "u",
+    "rechallenge": "n",
+    "otherCause": "u",
+    "placebo": "n",
+    "toxic": "n",
+    "doseRelated": "u",
+    "pastExposure": "n",
+    "objective": "y"
+   },
+   "total": 1,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "y",
+    "dechallenge": "y",
+    "rechallenge": "y",
+    "otherCause": "y",
+    "placebo": "u",
+    "toxic": "y",
+    "doseRelated": "y",
+    "pastExposure": "n",
+    "objective": "u"
+   },
+   "total": 7,
+   "label": "Probable"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "n",
+    "dechallenge": "n",
+    "rechallenge": "y",
+    "otherCause": "y",
+    "placebo": "n",
+    "toxic": "u",
+    "doseRelated": "n",
+    "pastExposure": "u",
+    "objective": "u"
+   },
+   "total": 2,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "n",
+    "afterDrug": "y",
+    "dechallenge": "u",
+    "rechallenge": "u",
+    "otherCause": "u",
+    "placebo": "u",
+    "toxic": "u",
+    "doseRelated": "u",
+    "pastExposure": "y",
+    "objective": "n"
+   },
+   "total": 3,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "u",
+    "afterDrug": "u",
+    "dechallenge": "n",
+    "rechallenge": "n",
+    "otherCause": "n",
+    "placebo": "n",
+    "toxic": "y",
+    "doseRelated": "n",
+    "pastExposure": "u",
+    "objective": "n"
+   },
+   "total": 3,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "y",
+    "dechallenge": "y",
+    "rechallenge": "y",
+    "otherCause": "n",
+    "placebo": "y",
+    "toxic": "y",
+    "doseRelated": "n",
+    "pastExposure": "u",
+    "objective": "y"
+   },
+   "total": 9,
+   "label": "Definite"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "y",
+    "dechallenge": "u",
+    "rechallenge": "y",
+    "otherCause": "u",
+    "placebo": "y",
+    "toxic": "n",
+    "doseRelated": "u",
+    "pastExposure": "y",
+    "objective": "y"
+   },
+   "total": 6,
+   "label": "Probable"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "u",
+    "dechallenge": "n",
+    "rechallenge": "y",
+    "otherCause": "u",
+    "placebo": "n",
+    "toxic": "n",
+    "doseRelated": "u",
+    "pastExposure": "n",
+    "objective": "n"
+   },
+   "total": 4,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "y",
+    "dechallenge": "n",
+    "rechallenge": "n",
+    "otherCause": "n",
+    "placebo": "n",
+    "toxic": "n",
+    "doseRelated": "y",
+    "pastExposure": "y",
+    "objective": "y"
+   },
+   "total": 8,
+   "label": "Probable"
+  },
+  {
+   "answers": {
+    "previous": "u",
+    "afterDrug": "n",
+    "dechallenge": "u",
+    "rechallenge": "n",
+    "otherCause": "n",
+    "placebo": "u",
+    "toxic": "y",
+    "doseRelated": "u",
+    "pastExposure": "y",
+    "objective": "y"
+   },
+   "total": 3,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "u",
+    "afterDrug": "n",
+    "dechallenge": "y",
+    "rechallenge": "u",
+    "otherCause": "u",
+    "placebo": "y",
+    "toxic": "u",
+    "doseRelated": "n",
+    "pastExposure": "u",
+    "objective": "y"
+   },
+   "total": 0,
+   "label": "Doubtful"
+  },
+  {
+   "answers": {
+    "previous": "u",
+    "afterDrug": "n",
+    "dechallenge": "u",
+    "rechallenge": "n",
+    "otherCause": "y",
+    "placebo": "n",
+    "toxic": "y",
+    "doseRelated": "u",
+    "pastExposure": "u",
+    "objective": "u"
+   },
+   "total": -1,
+   "label": "Doubtful"
+  },
+  {
+   "answers": {
+    "previous": "n",
+    "afterDrug": "u",
+    "dechallenge": "y",
+    "rechallenge": "u",
+    "otherCause": "y",
+    "placebo": "y",
+    "toxic": "n",
+    "doseRelated": "u",
+    "pastExposure": "y",
+    "objective": "y"
+   },
+   "total": 1,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "u",
+    "afterDrug": "n",
+    "dechallenge": "n",
+    "rechallenge": "u",
+    "otherCause": "y",
+    "placebo": "y",
+    "toxic": "n",
+    "doseRelated": "n",
+    "pastExposure": "n",
+    "objective": "y"
+   },
+   "total": -2,
+   "label": "Doubtful"
+  },
+  {
+   "answers": {
+    "previous": "u",
+    "afterDrug": "u",
+    "dechallenge": "n",
+    "rechallenge": "n",
+    "otherCause": "u",
+    "placebo": "n",
+    "toxic": "n",
+    "doseRelated": "y",
+    "pastExposure": "y",
+    "objective": "y"
+   },
+   "total": 3,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "n",
+    "dechallenge": "y",
+    "rechallenge": "n",
+    "otherCause": "y",
+    "placebo": "n",
+    "toxic": "u",
+    "doseRelated": "u",
+    "pastExposure": "y",
+    "objective": "n"
+   },
+   "total": 1,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "u",
+    "afterDrug": "n",
+    "dechallenge": "u",
+    "rechallenge": "y",
+    "otherCause": "u",
+    "placebo": "y",
+    "toxic": "n",
+    "doseRelated": "u",
+    "pastExposure": "y",
+    "objective": "n"
+   },
+   "total": 1,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "n",
+    "dechallenge": "u",
+    "rechallenge": "n",
+    "otherCause": "y",
+    "placebo": "u",
+    "toxic": "n",
+    "doseRelated": "n",
+    "pastExposure": "n",
+    "objective": "u"
+   },
+   "total": -2,
+   "label": "Doubtful"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "u",
+    "dechallenge": "y",
+    "rechallenge": "y",
+    "otherCause": "y",
+    "placebo": "y",
+    "toxic": "y",
+    "doseRelated": "u",
+    "pastExposure": "n",
+    "objective": "u"
+   },
+   "total": 3,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "u",
+    "dechallenge": "u",
+    "rechallenge": "n",
+    "otherCause": "u",
+    "placebo": "n",
+    "toxic": "y",
+    "doseRelated": "u",
+    "pastExposure": "u",
+    "objective": "y"
+   },
+   "total": 3,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "y",
+    "dechallenge": "u",
+    "rechallenge": "u",
+    "otherCause": "y",
+    "placebo": "u",
+    "toxic": "u",
+    "doseRelated": "y",
+    "pastExposure": "n",
+    "objective": "y"
+   },
+   "total": 4,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "y",
+    "dechallenge": "n",
+    "rechallenge": "y",
+    "otherCause": "n",
+    "placebo": "u",
+    "toxic": "y",
+    "doseRelated": "u",
+    "pastExposure": "n",
+    "objective": "n"
+   },
+   "total": 8,
+   "label": "Probable"
+  },
+  {
+   "answers": {
+    "previous": "u",
+    "afterDrug": "n",
+    "dechallenge": "y",
+    "rechallenge": "y",
+    "otherCause": "u",
+    "placebo": "n",
+    "toxic": "n",
+    "doseRelated": "u",
+    "pastExposure": "u",
+    "objective": "u"
+   },
+   "total": 3,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "n",
+    "afterDrug": "u",
+    "dechallenge": "y",
+    "rechallenge": "u",
+    "otherCause": "y",
+    "placebo": "u",
+    "toxic": "u",
+    "doseRelated": "y",
+    "pastExposure": "n",
+    "objective": "y"
+   },
+   "total": 2,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "u",
+    "afterDrug": "y",
+    "dechallenge": "y",
+    "rechallenge": "y",
+    "otherCause": "y",
+    "placebo": "n",
+    "toxic": "u",
+    "doseRelated": "u",
+    "pastExposure": "y",
+    "objective": "u"
+   },
+   "total": 6,
+   "label": "Probable"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "n",
+    "dechallenge": "u",
+    "rechallenge": "u",
+    "otherCause": "u",
+    "placebo": "u",
+    "toxic": "n",
+    "doseRelated": "y",
+    "pastExposure": "u",
+    "objective": "y"
+   },
+   "total": 2,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "y",
+    "dechallenge": "n",
+    "rechallenge": "y",
+    "otherCause": "y",
+    "placebo": "u",
+    "toxic": "n",
+    "doseRelated": "u",
+    "pastExposure": "y",
+    "objective": "y"
+   },
+   "total": 6,
+   "label": "Probable"
+  },
+  {
+   "answers": {
+    "previous": "n",
+    "afterDrug": "n",
+    "dechallenge": "u",
+    "rechallenge": "u",
+    "otherCause": "u",
+    "placebo": "u",
+    "toxic": "y",
+    "doseRelated": "u",
+    "pastExposure": "n",
+    "objective": "n"
+   },
+   "total": 0,
+   "label": "Doubtful"
+  },
+  {
+   "answers": {
+    "previous": "u",
+    "afterDrug": "u",
+    "dechallenge": "n",
+    "rechallenge": "u",
+    "otherCause": "y",
+    "placebo": "u",
+    "toxic": "u",
+    "doseRelated": "n",
+    "pastExposure": "u",
+    "objective": "y"
+   },
+   "total": 0,
+   "label": "Doubtful"
+  },
+  {
+   "answers": {
+    "previous": "n",
+    "afterDrug": "y",
+    "dechallenge": "n",
+    "rechallenge": "y",
+    "otherCause": "n",
+    "placebo": "n",
+    "toxic": "n",
+    "doseRelated": "y",
+    "pastExposure": "u",
+    "objective": "y"
+   },
+   "total": 9,
+   "label": "Definite"
+  },
+  {
+   "answers": {
+    "previous": "n",
+    "afterDrug": "y",
+    "dechallenge": "y",
+    "rechallenge": "u",
+    "otherCause": "n",
+    "placebo": "y",
+    "toxic": "y",
+    "doseRelated": "u",
+    "pastExposure": "u",
+    "objective": "u"
+   },
+   "total": 5,
+   "label": "Probable"
+  },
+  {
+   "answers": {
+    "previous": "n",
+    "afterDrug": "y",
+    "dechallenge": "n",
+    "rechallenge": "y",
+    "otherCause": "n",
+    "placebo": "y",
+    "toxic": "u",
+    "doseRelated": "y",
+    "pastExposure": "n",
+    "objective": "n"
+   },
+   "total": 6,
+   "label": "Probable"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "u",
+    "dechallenge": "y",
+    "rechallenge": "y",
+    "otherCause": "u",
+    "placebo": "n",
+    "toxic": "u",
+    "doseRelated": "n",
+    "pastExposure": "n",
+    "objective": "n"
+   },
+   "total": 5,
+   "label": "Probable"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "n",
+    "dechallenge": "n",
+    "rechallenge": "y",
+    "otherCause": "u",
+    "placebo": "n",
+    "toxic": "y",
+    "doseRelated": "n",
+    "pastExposure": "u",
+    "objective": "n"
+   },
+   "total": 4,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "n",
+    "afterDrug": "u",
+    "dechallenge": "y",
+    "rechallenge": "n",
+    "otherCause": "n",
+    "placebo": "u",
+    "toxic": "u",
+    "doseRelated": "n",
+    "pastExposure": "u",
+    "objective": "y"
+   },
+   "total": 3,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "y",
+    "dechallenge": "y",
+    "rechallenge": "y",
+    "otherCause": "n",
+    "placebo": "n",
+    "toxic": "y",
+    "doseRelated": "y",
+    "pastExposure": "n",
+    "objective": "y"
+   },
+   "total": 12,
+   "label": "Definite"
+  },
+  {
+   "answers": {
+    "previous": "n",
+    "afterDrug": "u",
+    "dechallenge": "n",
+    "rechallenge": "n",
+    "otherCause": "y",
+    "placebo": "u",
+    "toxic": "u",
+    "doseRelated": "u",
+    "pastExposure": "n",
+    "objective": "u"
+   },
+   "total": -2,
+   "label": "Doubtful"
+  },
+  {
+   "answers": {
+    "previous": "n",
+    "afterDrug": "y",
+    "dechallenge": "n",
+    "rechallenge": "y",
+    "otherCause": "u",
+    "placebo": "y",
+    "toxic": "n",
+    "doseRelated": "y",
+    "pastExposure": "n",
+    "objective": "y"
+   },
+   "total": 5,
+   "label": "Probable"
+  },
+  {
+   "answers": {
+    "previous": "u",
+    "afterDrug": "y",
+    "dechallenge": "n",
+    "rechallenge": "y",
+    "otherCause": "u",
+    "placebo": "y",
+    "toxic": "y",
+    "doseRelated": "n",
+    "pastExposure": "y",
+    "objective": "n"
+   },
+   "total": 5,
+   "label": "Probable"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "n",
+    "dechallenge": "u",
+    "rechallenge": "n",
+    "otherCause": "n",
+    "placebo": "u",
+    "toxic": "y",
+    "doseRelated": "y",
+    "pastExposure": "u",
+    "objective": "u"
+   },
+   "total": 3,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "y",
+    "dechallenge": "y",
+    "rechallenge": "n",
+    "otherCause": "y",
+    "placebo": "y",
+    "toxic": "y",
+    "doseRelated": "n",
+    "pastExposure": "u",
+    "objective": "n"
+   },
+   "total": 2,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "u",
+    "afterDrug": "y",
+    "dechallenge": "n",
+    "rechallenge": "n",
+    "otherCause": "u",
+    "placebo": "u",
+    "toxic": "y",
+    "doseRelated": "n",
+    "pastExposure": "n",
+    "objective": "y"
+   },
+   "total": 3,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "n",
+    "afterDrug": "y",
+    "dechallenge": "y",
+    "rechallenge": "y",
+    "otherCause": "u",
+    "placebo": "u",
+    "toxic": "u",
+    "doseRelated": "y",
+    "pastExposure": "u",
+    "objective": "n"
+   },
+   "total": 6,
+   "label": "Probable"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "n",
+    "dechallenge": "y",
+    "rechallenge": "u",
+    "otherCause": "u",
+    "placebo": "n",
+    "toxic": "u",
+    "doseRelated": "n",
+    "pastExposure": "u",
+    "objective": "n"
+   },
+   "total": 2,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "u",
+    "afterDrug": "n",
+    "dechallenge": "u",
+    "rechallenge": "y",
+    "otherCause": "y",
+    "placebo": "n",
+    "toxic": "y",
+    "doseRelated": "u",
+    "pastExposure": "u",
+    "objective": "u"
+   },
+   "total": 2,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "y",
+    "afterDrug": "y",
+    "dechallenge": "y",
+    "rechallenge": "y",
+    "otherCause": "y",
+    "placebo": "y",
+    "toxic": "y",
+    "doseRelated": "y",
+    "pastExposure": "y",
+    "objective": "y"
+   },
+   "total": 8,
+   "label": "Probable"
+  },
+  {
+   "answers": {
+    "previous": "n",
+    "afterDrug": "n",
+    "dechallenge": "n",
+    "rechallenge": "n",
+    "otherCause": "n",
+    "placebo": "n",
+    "toxic": "n",
+    "doseRelated": "n",
+    "pastExposure": "n",
+    "objective": "n"
+   },
+   "total": 1,
+   "label": "Possible"
+  },
+  {
+   "answers": {
+    "previous": "u",
+    "afterDrug": "u",
+    "dechallenge": "u",
+    "rechallenge": "u",
+    "otherCause": "u",
+    "placebo": "u",
+    "toxic": "u",
+    "doseRelated": "u",
+    "pastExposure": "u",
+    "objective": "u"
+   },
+   "total": 0,
+   "label": "Doubtful"
+  }
+ ],
+ "extremes": {
+  "allYes": 8,
+  "allNo": 1
+ },
+ "whoUmc": [
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Certain"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Certain"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Probable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Probable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Probable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Probable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Probable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Probable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "plausible",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unlikely",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "no",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Unlikely"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "yes",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "improved",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unchanged",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "unknown",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "returned",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "noReturn",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "unknown",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": true,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": true
+   },
+   "label": "Possible"
+  },
+  {
+   "f": {
+    "timing": "unknown",
+    "otherCause": "unknown",
+    "dechallenge": "notDone",
+    "rechallenge": "notDone",
+    "known": false,
+    "levels": true,
+    "enough": false
+   },
+   "label": "Unassessable"
+  }
+ ],
+ "whoCount": 576
+}

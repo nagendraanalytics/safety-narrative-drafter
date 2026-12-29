@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Safety narrative drafter</title><meta name="description" content="Draft a serious adverse event narrative from case details, with a timeline, causality scores and a completeness check.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23efe9e0'/%3E%3Cpath d='M6 6h13l7 7v13H6z' fill='%23fff' stroke='%23241f19' stroke-width='2'/%3E%3Cpath d='M19 6v7h7' fill='none' stroke='%23241f19' stroke-width='2'/%3E%3Cpath d='M10 18h12M10 22h8' stroke='%2385271c' stroke-width='2'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#e9e6e1;--card:#fff;--ink:#201d19;--soft:#5e584f;--line:#d6d1c8;--rule:#ece8e2;--ac:#85271c;--ac2:#44586b;--ok:#1d6b4a;--warn:#8a5300;--bad:#9c2318;--abg:#fbeedb;--mark:#fdf0cf;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#141311;--card:#1d1c19;--ink:#ece8e2;--soft:#a69f94;--line:#35322c;--rule:#272521;--ac:#f0978a;--ac2:#93b2cc;--ok:#5fcc9f;--warn:#f0b860;--bad:#ff9d93;--abg:#3a2c12;--mark:#3d3520;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}h1,h2,h3,p{margin:0}
+.mono,.cid{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--ac);outline-offset:2px}.soft{color:var(--soft)}.sm{font-size:.875rem;line-height:1.45}
+main,footer{max-width:1130px;margin:0 auto;padding:0 26px}h1{font-size:.8125rem;font-weight:700;padding:22px 0 0;letter-spacing:.14em;text-transform:uppercase;color:var(--ac)}
+.hero{display:grid;grid-template-columns:auto 1fr;gap:14px 42px;align-items:center;padding:12px 0 20px;border-bottom:2px solid var(--ink)}
+.cid{font-size:clamp(1.7rem,4.5vw,2.6rem);line-height:1.1;font-weight:600;letter-spacing:-.01em}.cid span{display:block;font-family:system-ui,sans-serif;font-size:.8125rem;font-weight:600;color:var(--soft);letter-spacing:.1em;text-transform:uppercase;margin-bottom:7px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.chip{padding:5px 12px;border-radius:3px;font-weight:600;font-size:.875rem;background:var(--rule)}.chip.ok{background:color-mix(in srgb,var(--ok) 16%,transparent);color:var(--ok)}.chip.bad{background:color-mix(in srgb,var(--bad) 13%,transparent);color:var(--bad)}.chip.warn{background:var(--abg);color:var(--warn)}
+.priv{background:var(--abg);color:var(--warn);border-left:4px solid var(--warn);padding:10px 14px;border-radius:0 4px 4px 0;margin-top:14px;font-weight:600;max-width:90ch}
+section{background:var(--card);border:1px solid var(--line);border-radius:5px;padding:22px 24px;margin:18px 0}h2{font-size:1.3125rem;font-weight:600;line-height:1.25}h2+p{max-width:78ch;margin-top:4px}h3{font-size:.75rem;font-weight:700;margin-top:20px;letter-spacing:.11em;text-transform:uppercase;color:var(--ac2)}
+input[type=text],input[type=date],select,textarea{width:100%;min-width:0;min-height:38px;background:var(--card);border:1px solid var(--soft);border-radius:3px;padding:5px 8px;font-size:.9375rem}input[aria-invalid=true]{border:2px solid var(--bad)}textarea{min-height:64px;resize:vertical;line-height:1.5}
+.set{display:grid;grid-template-columns:repeat(auto-fit,minmax(176px,1fr));gap:12px 18px;margin-top:12px}.set label{display:flex;flex-direction:column}.set b{font-weight:600;font-size:.875rem;line-height:1.3}.set small{color:var(--soft);font-size:.75rem;margin:1px 0 5px;min-height:1em}.set .wide{grid-column:span 2}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:10px}.ticks label{display:flex;gap:7px;align-items:center;font-size:.9375rem}.ticks input{width:18px;height:18px;min-height:0;accent-color:var(--ac)}
+.btn{background:var(--card);border:1px solid var(--soft);border-radius:3px;padding:6px 13px;min-height:38px;font-size:.9375rem}.btn:hover{border-color:var(--ink)}.btn[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:#fff}.lk{background:none;border:0;padding:0;color:var(--ac);text-decoration:underline;text-underline-offset:3px}.row{display:flex;gap:9px 14px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.err{color:var(--bad);font-weight:600;margin-top:12px}.err:empty{display:none}.note{background:var(--abg);color:var(--warn);padding:9px 13px;border-radius:3px;margin-top:12px;max-width:88ch}
+.bh{font-weight:600;font-size:1.0625rem;margin-top:22px}
+.narr{font:1.0625rem/1.8 Georgia,"Iowan Old Style","Times New Roman",serif;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--ac);border-radius:0 4px 4px 0;padding:18px 22px;margin-top:14px;max-width:80ch;white-space:pre-wrap}
+.tw{overflow-x:auto;margin-top:12px}table{border-collapse:collapse;width:100%;font-size:.9375rem}th,td{padding:7px 10px;text-align:right;border-bottom:1px solid var(--rule);white-space:nowrap}th{font-weight:600;font-size:.8125rem;white-space:normal;vertical-align:bottom;line-height:1.25;border-bottom:1px solid var(--soft)}th.l,td.l{text-align:left;padding-left:4px;white-space:normal}tr.on td{background:var(--mark)}
+.ch{margin-top:14px}.ch svg{display:block;width:100%;height:auto}.ch text{fill:var(--soft);font-size:12.5px}.ch text.s{fill:var(--ink);font-weight:600}
+.qs{display:grid;gap:8px;margin-top:12px}.q{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;padding:7px 10px;border:1px solid var(--line);border-radius:3px;font-size:.9375rem}.q .seg{display:inline-flex;border:1px solid var(--soft);border-radius:3px;overflow:hidden}.q .seg button{border:0;background:var(--card);padding:4px 11px;min-height:32px;font-size:.875rem}.q .seg button[aria-pressed=true]{background:var(--ac2);color:#fff}.q .pts{min-width:30px;text-align:right;font-weight:600;font-family:ui-monospace,Menlo,monospace}
+.list{display:grid;gap:7px;margin-top:12px}.item{display:grid;grid-template-columns:20px 1fr;gap:9px;align-items:start;padding:8px 10px;border:1px solid var(--line);border-radius:3px;font-size:.9375rem}.item.no{border-color:color-mix(in srgb,var(--bad) 40%,var(--line));background:color-mix(in srgb,var(--bad) 5%,transparent)}.item.no i{color:var(--bad)}.item.yes i{color:var(--ok)}.item i{font-style:normal}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:12px}
+footer{padding-bottom:36px;color:var(--soft);font-size:.875rem}footer p{max-width:94ch;margin-top:8px}
+@media(max-width:860px){main,footer{padding:0 14px}section{padding:18px 14px}.hero{grid-template-columns:1fr;gap:8px}.duo{grid-template-columns:1fr}.set .wide{grid-column:span 1}.q{grid-template-columns:1fr;gap:6px}th,td{padding:6px 7px;font-size:.875rem}table{min-width:420px}}
+</style></head><body><main id="main"></main>
+<footer><p>A first draft only. Every narrative must be read, corrected and approved by a qualified safety reviewer before it goes anywhere. Causality scores are tools for discussion, not decisions. Proof of concept, not validated.</p>
+<p>Everything runs in your browser and nothing is sent anywhere, but this is a public page: do not paste real patient data into it. Use your validated safety system for real cases.</p></footer>
+<script type="module">
+// Safety case narratives, worked out in the browser. Dates are plain ISO strings.
+const DAY = 864e5;
+const toDate = (iso) => { const m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(String(iso ?? "").trim()); if (!m) return null; const d = Date.UTC(+m[1], m[2] - 1, +m[3]); return new Date(d).getUTCMonth() === m[2] - 1 && +m[1] > 1899 && +m[1] < 2200 ? d : null; };
+const days = (a, b) => { const x = toDate(a), y = toDate(b); return x === null || y === null ? null : Math.round((y - x) / DAY); };
+// Day 1 is the first day of dosing, as study day is usually counted; there is no day 0.
+const studyDay = (start, when) => { const d = days(start, when); return d === null ? null : d >= 0 ? d + 1 : d; };
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const longDate = (iso) => { const d = toDate(iso); if (d === null) return "an unknown date"; const x = new Date(d); return `${x.getUTCDate()} ${MONTHS[x.getUTCMonth()]} ${x.getUTCFullYear()}`; };
+const spanWords = (n) => n === null ? "an unknown time" : n === 0 ? "the same day" : n === 1 ? "1 day" : n < 0 ? `${-n} days earlier` : n < 90 ? `${n} days` : n < 730 ? `${Math.round(n / 30.44)} months` : `${(n / 365.25).toFixed(1)} years`;
+
+const SERIOUS = [["death", "resulted in death"], ["lifeThreat", "was life-threatening"], ["hospital", "required hospital admission or made a stay longer"], ["disability", "caused lasting disability"], ["congenital", "was a birth defect"], ["important", "was medically important"]];
+const OUTCOMES = [["recovered", "recovered"], ["recovering", "recovering"], ["notRecovered", "not recovered"], ["sequelae", "recovered with lasting effects"], ["fatal", "fatal"], ["unknown", "unknown"]];
+const ACTIONS = [["withdrawn", "the study drug was permanently stopped"], ["interrupted", "the study drug was held"], ["reduced", "the dose was reduced"], ["increased", "the dose was increased"], ["unchanged", "no change was made to the study drug"], ["notApplicable", "no action was possible"], ["unknown", "the action taken is unknown"]];
+const CAUSALITY = ["Certain", "Probable", "Possible", "Unlikely", "Conditional", "Unassessable"];
+
+// Naranjo (1981). Each answer scores yes / no / do not know.
+const NARANJO = [
+  { id: "previous", q: "Are there earlier conclusive reports of this reaction?", y: 1, n: 0, u: 0 },
+  { id: "afterDrug", q: "Did the event appear after the drug was given?", y: 2, n: -1, u: 0 },
+  { id: "dechallenge", q: "Did it improve when the drug was stopped, or an antidote given?", y: 1, n: 0, u: 0 },
+  { id: "rechallenge", q: "Did it come back when the drug was given again?", y: 2, n: -1, u: 0 },
+  { id: "otherCause", q: "Could anything else alone have caused it?", y: -1, n: 2, u: 0 },
+  { id: "placebo", q: "Did it come back when a placebo was given?", y: -1, n: 1, u: 0 },
+  { id: "toxic", q: "Was the drug found in blood at a harmful level?", y: 1, n: 0, u: 0 },
+  { id: "doseRelated", q: "Was it worse on more drug, or milder on less?", y: 1, n: 0, u: 0 },
+  { id: "pastExposure", q: "Has the patient had the same reaction to this drug before?", y: 1, n: 0, u: 0 },
+  { id: "objective", q: "Was the event confirmed by any objective evidence?", y: 1, n: 0, u: 0 },
+];
+function naranjo(answers) {
+  let total = 0; const lines = [];
+  for (const q of NARANJO) { const a = answers[q.id] ?? "u", pts = a === "y" ? q.y : a === "n" ? q.n : q.u; total += pts; lines.push({ ...q, a, pts }); }
+  const label = total >= 9 ? "Definite" : total >= 5 ? "Probable" : total >= 1 ? "Possible" : "Doubtful";
+  return { total, label, lines };
+}
+// WHO-UMC, applied in order: the first set of conditions that fits decides it.
+function whoUmc(f) {
+  const { timing, otherCause, dechallenge, rechallenge, known, levels, enough } = f;
+  if (!enough) return { label: "Unassessable", why: "There is not enough information, or it contradicts itself." };
+  if (timing === "plausible" && otherCause === "no" && dechallenge === "improved" && rechallenge === "returned") return { label: "Certain", why: "The timing fits, nothing else explains it, it improved when the drug stopped and came back when it was given again." };
+  if (timing === "plausible" && otherCause === "no" && dechallenge === "improved") return { label: "Probable", why: "The timing fits, nothing else is a likely cause, and it improved when the drug stopped." };
+  if (timing === "plausible" && (otherCause !== "yes" || known)) return { label: "Possible", why: `The timing fits${otherCause === "unknown" ? ", though another cause cannot be ruled out" : known ? ", and this reaction is known for the drug" : ""}.` };
+  if (timing === "unlikely" || otherCause === "yes") return { label: "Unlikely", why: timing === "unlikely" ? "The timing makes the drug an improbable cause." : "Something else explains the event." };
+  if (!levels) return { label: "Conditional", why: "More data are needed before this can be judged." };
+  return { label: "Possible", why: "The timing fits and no other cause is established." };
+}
+// The four pieces a case must have before it can be reported at all (ICH E2B / regulatory minimum).
+const MINIMUM = [
+  { id: "patient", name: "An identifiable patient", has: (c) => !!(c.patientId.trim() || c.age || c.sex) },
+  { id: "reporter", name: "An identifiable reporter", has: (c) => !!c.reporter.trim() },
+  { id: "product", name: "A suspect product", has: (c) => !!c.drug.trim() },
+  { id: "event", name: "An adverse event", has: (c) => !!c.event.trim() },
+];
+const WANTED = [
+  { id: "onset", name: "Date the event started", ask: "On what date did the event start?", has: (c) => toDate(c.onset) !== null },
+  { id: "drugStart", name: "Date the study drug started", ask: "On what date was the first dose given?", has: (c) => toDate(c.drugStart) !== null },
+  { id: "dose", name: "Dose, route and how often", ask: "What dose, by what route and how often was it being taken?", has: (c) => !!c.dose.trim() },
+  { id: "outcome", name: "Outcome of the event", ask: "What was the outcome of the event, and on what date?", has: (c) => c.outcome !== "unknown" },
+  { id: "action", name: "Action taken with the drug", ask: "What was done with the study drug when the event started?", has: (c) => c.action !== "unknown" },
+  { id: "serious", name: "Why it is serious", ask: "Which seriousness criteria does this case meet?", has: (c) => c.serious.length > 0 },
+  { id: "history", name: "Relevant medical history", ask: "Does the patient have any relevant medical history, including none known?", has: (c) => !!c.history.trim() },
+  { id: "conmeds", name: "Other medicines being taken", ask: "What other medicines was the patient taking, including none?", has: (c) => !!c.conmeds.trim() },
+  { id: "treatment", name: "Treatment given for the event", ask: "Was any treatment given for the event?", has: (c) => !!c.treatment.trim() },
+  { id: "causality", name: "The investigator's view on cause", ask: "Does the investigator consider the event related to the study drug?", has: (c) => !!c.invCausality.trim() },
+  { id: "age", name: "Age", ask: "How old is the patient?", has: (c) => !!c.age },
+  { id: "sex", name: "Sex", ask: "What is the patient's sex?", has: (c) => !!c.sex },
+];
+const completeness = (c) => ({ minimum: MINIMUM.map((m) => ({ ...m, found: m.has(c) })), wanted: WANTED.map((w) => ({ ...w, found: w.has(c) })) });
+const queries = (c) => WANTED.filter((w) => !w.has(c)).map((w) => w.ask);
+
+const cap = (s) => s ? s[0].toUpperCase() + s.slice(1) : s;
+const join = (xs) => xs.length < 2 ? (xs[0] ?? "") : `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}`;
+const pronoun = (sex) => sex === "female" ? ["she", "her"] : sex === "male" ? ["he", "his"] : ["the patient", "their"];
+
+function narrative(c) {
+  const [he, his] = pronoun(c.sex), out = [];
+  const who = [c.age ? `${c.age}-year-old` : null, c.sex === "female" ? "female" : c.sex === "male" ? "male" : null, "patient"].filter(Boolean).join(" ");
+  const id = [c.caseId.trim() ? `case ${c.caseId.trim()}` : null, c.study.trim() ? `study ${c.study.trim()}` : null].filter(Boolean).join(" from ");
+  out.push(`${id ? `${cap(id)} concerns a ` : "This report concerns a "}${who}${c.patientId.trim() ? ` (${c.patientId.trim()})` : ""}${c.country.trim() ? ` in ${c.country.trim()}` : ""}, reported by ${c.reporter.trim() || "an unspecified reporter"}${toDate(c.reportDate) ? ` on ${longDate(c.reportDate)}` : ""}.`);
+  const hist = c.history.trim(), con = c.conmeds.trim();
+  out.push(`${cap(his)} medical history ${hist ? `included ${hist}` : "was not reported"}.${con ? ` Concomitant medication${/,| and /.test(con) ? "s" : ""} included ${con}.` : " No concomitant medications were reported."}`);
+  const dosing = [c.dose.trim(), c.route.trim(), c.frequency.trim()].filter(Boolean).join(" ");
+  out.push(`${cap(he)} began ${c.drug.trim() || "the study drug"}${dosing ? ` ${dosing}` : ""} on ${longDate(c.drugStart)}${c.indication.trim() ? ` for ${c.indication.trim()}` : ""}.`);
+  const sd = studyDay(c.drugStart, c.onset), lat = days(c.drugStart, c.onset);
+  const crit = c.serious.map((k) => (SERIOUS.find((s) => s[0] === k) || ["", k])[1]);
+  out.push(`On ${longDate(c.onset)}${sd !== null ? `, study day ${sd}${lat !== null && lat >= 0 ? ` and ${spanWords(lat)} after the first dose` : ""}` : ""}, ${he} experienced ${c.event.trim() || "an adverse event"}${c.eventDetail.trim() ? `: ${c.eventDetail.trim()}` : ""}.${crit.length ? ` The event was assessed as serious because it ${join(crit)}.` : ""}`);
+  if (c.tests.trim()) out.push(`Investigations showed ${c.tests.trim()}.`);
+  const act = (ACTIONS.find((a) => a[0] === c.action) || ["", "no action was recorded"])[1];
+  out.push(`${cap(act)}${toDate(c.actionDate) && c.action !== "unknown" && c.action !== "notApplicable" ? ` on ${longDate(c.actionDate)}` : ""}.${c.treatment.trim() ? ` The event was treated with ${c.treatment.trim()}.` : " No treatment was given for the event."}`);
+  if (c.dechallenge && c.dechallenge !== "notDone") out.push(c.dechallenge === "improved" ? `The event improved after the study drug was stopped.` : c.dechallenge === "unchanged" ? `The event did not change after the study drug was stopped.` : `The outcome of stopping the study drug is not known.`);
+  if (c.rechallenge && c.rechallenge !== "notDone") out.push(c.rechallenge === "returned" ? `The event returned when the study drug was given again.` : c.rechallenge === "noReturn" ? `The event did not return when the study drug was given again.` : `The outcome of giving the study drug again is not known.`);
+  const outc = (OUTCOMES.find((o) => o[0] === c.outcome) || ["", "unknown"])[1], dur = days(c.onset, c.outcomeDate);
+  out.push(`The outcome of the event was ${outc}${toDate(c.outcomeDate) ? ` on ${longDate(c.outcomeDate)}${dur !== null && dur >= 0 ? `, ${spanWords(dur)} after onset` : ""}` : ""}.${c.outcome === "fatal" ? ` ${cap(c.autopsy.trim() ? `An autopsy ${c.autopsy.trim()}` : "No autopsy information was provided")}.` : ""}`);
+  out.push(c.invCausality.trim() ? `The investigator assessed the event as ${c.invCausality.trim()} to ${c.drug.trim() || "the study drug"}.${c.sponsorCausality.trim() ? ` The sponsor assessed the event as ${c.sponsorCausality.trim()}.` : ""}`
+    : `The investigator did not give a view on whether ${c.drug.trim() || "the study drug"} caused the event.${c.sponsorCausality.trim() ? ` The sponsor assessed the event as ${c.sponsorCausality.trim()}.` : ""}`);
+  if (c.comment.trim()) out.push(c.comment.trim());
+  return out.join(" ").replace(/\s{2,}/g, " ").replace(/\s+\./g, ".");
+}
+function timeline(c) {
+  const pts = [["First dose", c.drugStart], ["Event started", c.onset], ["Action taken", c.actionDate], ["Outcome", c.outcomeDate]]
+    .map(([name, iso]) => ({ name, iso, t: toDate(iso) })).filter((p) => p.t !== null).sort((a, b) => a.t - b.t);
+  if (!pts.length) return { pts: [], span: 0 };
+  const a = pts[0].t, b = pts.at(-1).t, span = Math.round((b - a) / DAY);
+  return { pts: pts.map((p) => ({ ...p, day: Math.round((p.t - a) / DAY), studyDay: studyDay(c.drugStart, p.iso) })), span, from: a, to: b };
+}
+function problems(c) {
+  const e = [], bad = (k, t) => e.push([k, t]);
+  for (const [k, label] of [["drugStart", "the first dose"], ["onset", "the event starting"], ["actionDate", "the action taken"], ["outcomeDate", "the outcome"], ["reportDate", "the report"]])
+    if (String(c[k] ?? "").trim() && toDate(c[k]) === null) bad(k, `Write the date for ${label} as 2026-05-14.`);
+  if (c.age !== "" && !(Number.isInteger(+c.age) && +c.age >= 0 && +c.age <= 120)) bad("age", "Age should be a whole number from 0 to 120.");
+  const d = (k) => toDate(c[k]);
+  if (d("drugStart") && d("onset") && d("onset") < d("drugStart")) bad("onset", "The event starts before the first dose. Check the dates.");
+  if (d("onset") && d("outcomeDate") && d("outcomeDate") < d("onset")) bad("outcomeDate", "The outcome is before the event started. Check the dates.");
+  if (d("onset") && d("actionDate") && d("actionDate") < d("onset")) bad("actionDate", "The action was taken before the event started. Check the dates.");
+  if (c.outcome === "fatal" && !c.serious.includes("death")) bad("outcome", "The outcome is fatal but death is not ticked as a seriousness criterion.");
+  if (c.serious.includes("death") && c.outcome !== "fatal" && c.outcome !== "unknown") bad("outcome", "Death is ticked as a seriousness criterion but the outcome is not fatal.");
+  return e;
+}
+// Batch: one case a line. Columns are named in the first line.
+const COLS = ["caseId", "patientId", "age", "sex", "country", "event", "onset", "drug", "drugStart", "dose", "outcome", "action", "serious"];
+function readTable(text, blank) {
+  const lines = String(text).replace(/^\uFEFF/, "").split(/\r?\n/).filter((l) => l.trim()), out = [], errs = [];
+  if (!lines.length) return { rows: [], errs: [] };
+  const sep = lines[0].includes("\t") ? "\t" : ",";
+  const head = split(lines[0], sep).map((h) => h.trim().toLowerCase().replace(/[^a-z]/g, ""));
+  const map = COLS.map((c) => head.indexOf(c.toLowerCase()));
+  if (map.every((i) => i < 0)) return { rows: [], errs: [`The first line should name the columns: ${COLS.join(", ")}.`] };
+  lines.slice(1).forEach((line, i) => {
+    const cells = split(line, sep), c = { ...blank };
+    COLS.forEach((name, j) => { if (map[j] >= 0) { const v = (cells[map[j]] ?? "").trim();
+      if (name === "serious") c.serious = v ? v.split(/[;|]/).map((s) => s.trim()).filter((s) => SERIOUS.some((q) => q[0] === s)) : [];
+      else if (name === "outcome") c.outcome = OUTCOMES.some((o) => o[0] === v) ? v : "unknown";
+      else if (name === "action") c.action = ACTIONS.some((a) => a[0] === v) ? v : "unknown";
+      else c[name] = v; } });
+    const p = problems(c); if (p.length) errs.push(`Line ${i + 2}: ${p[0][1]}`);
+    out.push(c);
+  });
+  return { rows: out, errs };
+}
+function split(line, sep) { const out = []; let cur = "", q = false; for (let i = 0; i < line.length; i++) { const ch = line[i];
+  if (q) { if (ch === '"') { if (line[i + 1] === '"') { cur += '"'; i++; } else q = false; } else cur += ch; }
+  else if (ch === '"' && !cur.trim()) { q = true; cur = ""; } else if (ch === sep) { out.push(cur); cur = ""; } else cur += ch; }
+  out.push(cur); return out; }
+
+const $ = (s, r = document) => r.querySelector(s), KEY = "narrative-v1", X = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const EX = { caseId: "2026-000123", study: "ABC-301", patientId: "0104-007", age: "62", sex: "female", country: "India", reporter: "the investigator", reportDate: "2026-06-02",
+  history: "type 2 diabetes and high blood pressure", conmeds: "metformin 1,000 mg twice daily and amlodipine 5 mg once daily", drug: "Study drug X", dose: "50 mg", route: "by mouth", frequency: "once daily", indication: "moderate plaque psoriasis",
+  drugStart: "2026-03-10", event: "acute pancreatitis", eventDetail: "severe upper abdominal pain radiating to the back, with vomiting", onset: "2026-05-28", serious: ["hospital", "important"],
+  tests: "lipase 1,240 U/L (upper limit 60) and a CT scan showing pancreatic inflammation", action: "withdrawn", actionDate: "2026-05-28", treatment: "intravenous fluids, nil by mouth and pain relief",
+  dechallenge: "improved", rechallenge: "notDone", outcome: "recovered", outcomeDate: "2026-06-09", autopsy: "", invCausality: "possibly related", sponsorCausality: "possibly related", comment: "" };
+const BLANK = () => Object.fromEntries(Object.keys(EX).map((k) => [k, k === "serious" ? [] : k === "outcome" ? "unknown" : k === "action" ? "unknown" : k === "dechallenge" || k === "rechallenge" ? "notDone" : ""]));
+const NAR0 = { previous: "y", afterDrug: "y", dechallenge: "y", rechallenge: "u", otherCause: "n", placebo: "u", toxic: "u", doseRelated: "u", pastExposure: "n", objective: "y" };
+const WHO0 = { timing: "plausible", otherCause: "no", dechallenge: "improved", rechallenge: "notDone", known: true, levels: true, enough: true };
+const BASE = () => ({ c: { ...EX, serious: [...EX.serious] }, nar: { ...NAR0 }, who: { ...WHO0 }, table: "", tab: "one" });
+const clean = (o) => { const s = BASE(); if (o.c && typeof o.c === "object") for (const k of Object.keys(EX)) { if (k === "serious") { if (Array.isArray(o.c.serious)) s.c.serious = o.c.serious.filter((x) => SERIOUS.some((q) => q[0] === x)); } else if (typeof o.c[k] === "string") s.c[k] = o.c[k].slice(0, 2000); }
+  if (o.nar && typeof o.nar === "object") for (const q of NARANJO) if (["y", "n", "u"].includes(o.nar[q.id])) s.nar[q.id] = o.nar[q.id];
+  if (o.who && typeof o.who === "object") for (const k in WHO0) if (typeof o.who[k] === typeof WHO0[k]) s.who[k] = o.who[k];
+  if (typeof o.table === "string") s.table = o.table.slice(0, 100000); if (o.tab === "one" || o.tab === "many") s.tab = o.tab; return s; };
+let S; try { S = clean(JSON.parse(localStorage.getItem(KEY)) || {}); } catch { S = BASE(); }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* private window */ } };
+let view = null, timer = 0;
+const F = (k, label, hint, type = "text", wide = false) => `<label class="${wide ? "wide" : ""}"><b>${X(label)}</b><small>${X(hint)}</small>${type === "area" ? `<textarea data-c="${k}" id="i-${k}" autocomplete="off">${X(S.c[k])}</textarea>` : `<input type="${type}" data-c="${k}" id="i-${k}" value="${X(S.c[k])}" autocomplete="off">`}</label>`;
+const SEL = (k, label, hint, opts) => `<label><b>${X(label)}</b><small>${X(hint)}</small><select data-c="${k}" id="i-${k}">${opts.map(([v, t]) => `<option value="${v}" ${S.c[k] === v ? "selected" : ""}>${X(t)}</option>`).join("")}</select></label>`;
+
+function page() {
+  const one = S.tab === "one";
+  $("#main").innerHTML = `<h1>Safety narrative drafter</h1>
+  <div class="hero"><p class="cid" id="cid"></p><div><p id="lede"></p><div class="chips" id="chips"></div></div></div>
+  <p class="priv">This is a public web page. The example is invented. Do not paste real patient data here — use your validated safety system for real cases.</p>
+  <div class="row"><button class="btn" data-t="one" aria-pressed="${one}">One case</button><button class="btn" data-t="many" aria-pressed="${!one}">A table of cases</button></div>
+  ${one ? `<section><h2>The case</h2><p class="soft">Fill in what you have. Anything left blank is said plainly in the narrative rather than guessed.</p>
+  <h3>Patient and report</h3><div class="set">${F("caseId", "Case number", "")}${F("study", "Study", "")}${F("patientId", "Patient code", "Never a name")}${F("age", "Age", "Years")}${SEL("sex", "Sex", "", [["", "Not reported"], ["female", "Female"], ["male", "Male"]])}${F("country", "Country", "")}${F("reporter", "Reported by", "Such as the investigator")}${F("reportDate", "Date reported", "", "date")}</div>
+  <h3>Medical background</h3><div class="set">${F("history", "Medical history", "Conditions before the study", "area", true)}${F("conmeds", "Other medicines", "With doses if known", "area", true)}</div>
+  <h3>The study drug</h3><div class="set">${F("drug", "Study drug", "")}${F("dose", "Dose", "Such as 50 mg")}${F("route", "Route", "Such as by mouth")}${F("frequency", "How often", "Such as once daily")}${F("indication", "Given for", "")}${F("drugStart", "First dose", "", "date")}</div>
+  <h3>The event</h3><div class="set">${F("event", "Event", "The reported term")}${F("onset", "Date it started", "", "date")}${F("eventDetail", "What happened", "Signs and symptoms", "area", true)}${F("tests", "Tests and results", "", "area", true)}</div>
+  <p class="sm soft" style="margin-top:10px">Why is it serious?</p><div class="ticks">${SERIOUS.map(([k, t]) => `<label><input type="checkbox" data-s="${k}" ${S.c.serious.includes(k) ? "checked" : ""}>${X(t[0].toUpperCase() + t.slice(1))}</label>`).join("")}</div>
+  <h3>What was done, and what happened next</h3><div class="set">${SEL("action", "Action with the study drug", "", ACTIONS.map(([k, t]) => [k, t[0].toUpperCase() + t.slice(1)]))}${F("actionDate", "Date of that action", "", "date")}${F("treatment", "Treatment given", "For the event")}${SEL("dechallenge", "After stopping the drug", "", [["notDone", "Not stopped"], ["improved", "The event improved"], ["unchanged", "No change"], ["unknown", "Not known"]])}${SEL("rechallenge", "If the drug was restarted", "", [["notDone", "Not restarted"], ["returned", "The event came back"], ["noReturn", "It did not come back"], ["unknown", "Not known"]])}${SEL("outcome", "Outcome", "", OUTCOMES.map(([k, t]) => [k, t[0].toUpperCase() + t.slice(1)]))}${F("outcomeDate", "Date of outcome", "", "date")}${S.c.outcome === "fatal" ? F("autopsy", "Autopsy", "What it showed") : ""}</div>
+  <h3>Causality in the narrative</h3><div class="set">${F("invCausality", "Investigator's view", "Such as possibly related")}${F("sponsorCausality", "Sponsor's view", "")}${F("comment", "Anything to add", "Goes at the end", "area", true)}</div>
+  <p class="err" id="err" role="alert"></p>
+  <div class="row"><button class="btn" data-a="example">Put the example back</button><button class="btn" data-a="blank">Empty the form</button></div></section>
+  <section><h2>The narrative</h2><p class="soft">Built from the fields above. Read every line and correct it.</p><div class="narr" id="narr"></div>
+  <div class="row"><button class="btn" data-a="copy">Copy the narrative</button><button class="btn" data-a="copyall">Copy everything</button><span id="said" role="status" class="soft"></span></div></section>
+  <section><h2>The case as a timeline</h2><div class="ch" id="tl"></div><div class="tw" id="tlt"></div></section>
+  <section><h2>How likely is the drug to be the cause</h2><p class="soft">Two standard methods. Both are aids to judgement, not answers.</p>
+  <div class="duo"><div><h3 style="margin-top:0">Naranjo</h3><div class="qs" id="nq"></div><p id="nscore" style="margin-top:12px"></p></div>
+  <div><h3 style="margin-top:0">WHO-UMC</h3><div class="set" id="wq"></div><p id="wscore" style="margin-top:14px"></p></div></div></section>
+  <section><h2>Is the case complete</h2><p class="soft">The four pieces a case needs before it can be reported, then the fields a reviewer will ask about.</p>
+  <div class="list" id="minimum"></div><h3>Follow-up questions to send</h3><div id="queries"></div></section>`
+  : `<section><h2>A table of cases</h2><p class="soft">One case a line, with the column names on the first line. Tabs or commas. Again: invented data only.</p>
+  <p class="sm soft" style="margin-top:12px">Columns: ${COLS.join(", ")}. Seriousness can list several, separated by | — ${SERIOUS.map((s) => s[0]).join(", ")}. Outcome: ${OUTCOMES.map((o) => o[0]).join(", ")}. Action: ${ACTIONS.map((a) => a[0]).join(", ")}.</p>
+  <textarea id="table" spellcheck="false" style="min-height:200px;font-family:ui-monospace,Menlo,monospace;font-size:.875rem" aria-label="A table of cases">${X(S.table)}</textarea>
+  <div class="row"><button class="btn" data-a="exTable">Put an example table in</button><button class="btn" data-a="clearTable">Clear</button><button class="btn" data-a="copyBatch">Copy all narratives</button><span id="said" role="status" class="soft"></span></div>
+  <p class="err" id="berr" role="alert"></p><div id="batch"></div></section>`}`;
+  run();
+}
+function run() {
+  save(); if (S.tab === "many") return batch();
+  const c = S.c, e = problems(c);
+  document.querySelectorAll("[data-c]").forEach((i) => i.setAttribute("aria-invalid", e.some(([k]) => i.id === `i-${k}`)));
+  $("#err").textContent = [...new Set(e.map((v) => v[1]))].join(" ");
+  const nr = naranjo(S.nar), wu = whoUmc(S.who), comp = completeness(c), q = queries(c), miss = comp.minimum.filter((m) => !m.found);
+  view = { c, nr, wu, comp, q };
+  $("#cid").innerHTML = `<span>Case</span>${X(c.caseId.trim() || "no number")}`;
+  const crit = c.serious.length;
+  $("#lede").textContent = e.length ? [...new Set(e.map((v) => v[1]))][0] : `${c.event.trim() || "An event"} in ${c.age ? `a ${c.age}-year-old` : "a patient"}${c.sex ? ` ${c.sex}` : ""}, ${crit ? `serious on ${crit} ground${crit === 1 ? "" : "s"}` : "with no seriousness criterion ticked"}.`;
+  $("#chips").innerHTML = `<span class="chip ${crit ? "bad" : "warn"}">${crit ? `Serious: ${c.serious.map((k) => (SERIOUS.find((s) => s[0] === k) || [])[1]).join("; ")}` : "Seriousness not ticked"}</span><span class="chip">Naranjo ${nr.total}, ${nr.label}</span><span class="chip">WHO-UMC ${wu.label}</span><span class="chip ${miss.length ? "bad" : q.length ? "warn" : "ok"}">${miss.length ? `${miss.length} of the minimum four missing` : q.length ? `${q.length} follow-up question${q.length === 1 ? "" : "s"}` : "Complete"}</span>`;
+  $("#narr").textContent = narrative(c);
+  drawTimeline(); naranjoUi(); whoUi(); completenessUi();
+}
+function drawTimeline() {
+  const t = timeline(S.c);
+  if (t.pts.length < 2) { $("#tl").innerHTML = `<p class="soft" style="margin-top:12px">Add at least two dates to draw the timeline.</p>`; $("#tlt").innerHTML = ""; return; }
+  const wide = innerWidth > 760, W = wide ? 1000 : 440, L = 20, R = 20, span = Math.max(1, t.span), need = wide ? 190 : 150;
+  const x = (d) => L + (W - L - R) * d / span;
+  // Labels are put on rows above and below the line, each far enough from the last on that row.
+  const rows = [], place = [];
+  for (const p of t.pts) { let r = 0; while (rows[r] !== undefined && x(p.day) - rows[r] < need) r++; rows[r] = x(p.day); place.push({ p, r }); }
+  const nUp = Math.ceil(rows.length / 2), y = 24 + nUp * 34, H = y + Math.max(1, rows.length - nUp) * 34 + 8;
+  let g = `<line x1="${L}" x2="${W - R}" y1="${y}" y2="${y}" stroke="var(--soft)" stroke-width="2"/>`;
+  for (const { p, r } of place) {
+    const up = r < nUp, lvl = up ? nUp - r : r - nUp + 1, yy = up ? y - 14 - (lvl - 1) * 34 : y + 14 + (lvl - 1) * 34;
+    const px = x(p.day), end = px > W - 130, anc = end ? "end" : px < 110 ? "start" : "middle";
+    g += `<line x1="${px}" x2="${px}" y1="${y}" y2="${yy}" stroke="var(--ac)"/><circle cx="${px}" cy="${y}" r="6" fill="var(--ac)"/>`;
+    g += `<text class="s" x="${px}" y="${up ? yy - 16 : yy + 14}" text-anchor="${anc}">${X(p.name)}</text><text x="${px}" y="${up ? yy - 3 : yy + 27}" text-anchor="${anc}">${longDate(p.iso)}${p.studyDay !== null ? ` \u00b7 day ${p.studyDay}` : ""}</text>`;
+  }
+  $("#tl").innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Timeline over ${span} days: ${t.pts.map((p) => `${p.name} on ${longDate(p.iso)}`).join(", ")}">${g}</svg>`;
+  const lat = days(S.c.drugStart, S.c.onset), dur = days(S.c.onset, S.c.outcomeDate), toAct = days(S.c.onset, S.c.actionDate);
+  $("#tlt").innerHTML = `<table><thead><tr><th class="l">Interval</th><th>Days</th><th class="l">In words</th></tr></thead><tbody>
+  ${[["First dose to the event starting", lat], ["Event starting to the action taken", toAct], ["Event starting to the outcome", dur], ["First dose to the outcome", days(S.c.drugStart, S.c.outcomeDate)]].map(([n, v]) => `<tr><td class="l">${n}</td><td>${v === null ? "–" : v}</td><td class="l">${v === null ? "not known" : spanWords(v)}</td></tr>`).join("")}</tbody></table>`;
+}
+function naranjoUi() {
+  const nr = view.nr;
+  $("#nq").innerHTML = NARANJO.map((q) => { const a = S.nar[q.id] ?? "u";
+    return `<div class="q"><span>${X(q.q)}</span><span class="seg">${[["y", "Yes"], ["n", "No"], ["u", "Not known"]].map(([v, t]) => `<button data-n="${q.id}" data-v="${v}" aria-pressed="${a === v}">${t}</button>`).join("")}</span><span class="pts">${(a === "y" ? q.y : a === "n" ? q.n : q.u) > 0 ? "+" : ""}${a === "y" ? q.y : a === "n" ? q.n : q.u}</span></div>`; }).join("");
+  $("#nscore").innerHTML = `<b>Score ${nr.total}: ${nr.label}.</b> <span class="soft">9 or more is definite, 5 to 8 probable, 1 to 4 possible, 0 or less doubtful.</span>`;
+}
+function whoUi() {
+  const w = S.who, sel = (k, label, opts) => `<label><b>${X(label)}</b><small></small><select data-w="${k}">${opts.map(([v, t]) => `<option value="${v}" ${String(w[k]) === String(v) ? "selected" : ""}>${X(t)}</option>`).join("")}</select></label>`;
+  $("#wq").innerHTML = sel("timing", "Timing after the dose", [["plausible", "Fits a drug cause"], ["unlikely", "Does not fit"], ["unknown", "Not known"]])
+    + sel("otherCause", "Could the illness or another drug explain it?", [["no", "No"], ["yes", "Yes"], ["unknown", "Not known"]])
+    + sel("dechallenge", "On stopping the drug", [["improved", "It improved"], ["unchanged", "No change"], ["unknown", "Not known"], ["notDone", "Not stopped"]])
+    + sel("rechallenge", "On restarting the drug", [["returned", "It came back"], ["noReturn", "It did not"], ["unknown", "Not known"], ["notDone", "Not restarted"]])
+    + sel("known", "Is this a known reaction to the drug?", [[true, "Yes"], [false, "No or not known"]])
+    + sel("levels", "Is there enough to judge at all?", [[true, "Yes"], [false, "More data needed"]])
+    + sel("enough", "Is the report consistent and usable?", [[true, "Yes"], [false, "No, or it contradicts itself"]]);
+  $("#wscore").innerHTML = `<b>${X(view.wu.label)}.</b> <span class="soft">${X(view.wu.why)}</span>`;
+}
+function completenessUi() {
+  const { comp, q } = view;
+  $("#minimum").innerHTML = [...comp.minimum.map((m) => ({ ...m, key: true })), ...comp.wanted].map((m) => `<div class="item ${m.found ? "yes" : "no"}"><i>${m.found ? "✓" : "✕"}</i><div><b>${X(m.name)}</b>${m.key ? ' <span class="sm soft">(required before reporting)</span>' : ""}</div></div>`).join("");
+  $("#queries").innerHTML = q.length ? `<div class="narr" style="border-left-color:var(--ac2)">${q.map((x, i) => `${i + 1}. ${X(x)}`).join("\n")}</div>` : `<p style="margin-top:12px">Nothing is missing from the list.</p>`;
+}
+const EXTABLE = `caseId,age,sex,country,event,onset,drug,drugStart,dose,outcome,action,serious
+2026-000123,62,female,India,acute pancreatitis,2026-05-28,Study drug X,2026-03-10,50 mg,recovered,withdrawn,hospital|important
+2026-000124,45,male,Germany,maculopapular rash,2026-04-02,Study drug X,2026-03-18,50 mg,recovering,interrupted,important
+2026-000125,71,female,Brazil,pulmonary embolism,2026-05-11,Study drug X,2026-02-02,100 mg,fatal,withdrawn,death|lifeThreat`;
+function batch() {
+  const blank = BLANK(), { rows, errs } = readTable(S.table, blank);
+  $("#berr").textContent = errs.slice(0, 3).join(" ") + (errs.length > 3 ? ` And ${errs.length - 3} more.` : "");
+  view = { rows };
+  $("#cid").innerHTML = `<span>Cases</span>${rows.length}`;
+  $("#lede").textContent = rows.length ? `${rows.length} narrative${rows.length === 1 ? "" : "s"} drafted from the table. Each one still needs a reviewer.` : "Paste a table, or press the button for an example.";
+  const missing = rows.reduce((a, c) => a + queries(c).length, 0);
+  $("#chips").innerHTML = rows.length ? `<span class="chip">${rows.length} case${rows.length === 1 ? "" : "s"}</span><span class="chip ${missing ? "warn" : "ok"}">${missing} follow-up question${missing === 1 ? "" : "s"} in all</span><span class="chip ${errs.length ? "bad" : "ok"}">${errs.length ? `${errs.length} line${errs.length === 1 ? "" : "s"} to check` : "No date problems"}</span>` : "";
+  $("#batch").innerHTML = rows.map((c, i) => `<p class="bh">${X(c.caseId.trim() || `Case ${i + 1}`)}${c.event.trim() ? ` — ${X(c.event.trim())}` : ""}</p><div class="narr">${X(narrative(c))}</div>${queries(c).length ? `<p class="sm soft" style="margin-top:8px">${queries(c).length} follow-up question${queries(c).length === 1 ? "" : "s"}: ${X(queries(c).slice(0, 3).join(" "))}${queries(c).length > 3 ? " …" : ""}</p>` : ""}`).join("");
+}
+const copy = (t) => { if (!t) { $("#said").textContent = "Nothing to copy."; return; } navigator.clipboard.writeText(t).then(() => { $("#said").textContent = "Copied."; }, () => { $("#said").textContent = "Your browser blocked copying."; }); };
+function everything() {
+  const { c, nr, wu, q } = view;
+  return [`Case ${c.caseId.trim() || "(no number)"}${c.study.trim() ? `, study ${c.study.trim()}` : ""}`, "", "NARRATIVE", narrative(c), "",
+    "CAUSALITY", `Naranjo ${nr.total} (${nr.label}): ` + nr.lines.filter((l) => l.pts).map((l) => `${l.id} ${l.pts > 0 ? "+" : ""}${l.pts}`).join(", "), `WHO-UMC ${wu.label}. ${wu.why}`, "",
+    q.length ? "FOLLOW-UP QUESTIONS" : "FOLLOW-UP: none", ...q.map((x, i) => `${i + 1}. ${x}`), "",
+    "Drafted by a proof-of-concept tool. A qualified reviewer must check and approve it."].join("\n");
+}
+const M = $("#main"), soon = (ms = 220) => { clearTimeout(timer); timer = setTimeout(run, ms); };
+M.addEventListener("input", (ev) => { const t = ev.target;
+  if (t.id === "table") { S.table = t.value; soon(300); } else if (t.dataset.c) { S.c[t.dataset.c] = t.value; soon(); } });
+M.addEventListener("change", (ev) => { const t = ev.target;
+  if (t.dataset.s) { const k = t.dataset.s; S.c.serious = t.checked ? [...new Set([...S.c.serious, k])] : S.c.serious.filter((x) => x !== k); soon(40); }
+  else if (t.dataset.w) { const v = t.value; S.who[t.dataset.w] = v === "true" ? true : v === "false" ? false : v; soon(40); }
+  else if (t.dataset.c === "outcome" || t.dataset.c === "sex") { S.c[t.dataset.c] = t.value; page(); }
+  else if (t.dataset.c) { S.c[t.dataset.c] = t.value; soon(40); } });
+M.addEventListener("click", (ev) => { const b = ev.target.closest("button"); if (!b) return;
+  if (b.dataset.t) { S.tab = b.dataset.t; page(); return; }
+  if (b.dataset.n) { S.nar[b.dataset.n] = b.dataset.v; save(); view.nr = naranjo(S.nar); naranjoUi(); run(); return; }
+  const a = b.dataset.a;
+  if (a === "example") { S.c = { ...EX, serious: [...EX.serious] }; page(); }
+  if (a === "blank") { S.c = BLANK(); S.nar = Object.fromEntries(NARANJO.map((q) => [q.id, "u"])); S.who = { timing: "unknown", otherCause: "unknown", dechallenge: "notDone", rechallenge: "notDone", known: false, levels: false, enough: true }; page(); }
+  if (a === "exTable") { S.table = EXTABLE; page(); }
+  if (a === "clearTable") { S.table = ""; page(); }
+  if (a === "copy") copy(narrative(S.c));
+  if (a === "copyall") copy(everything());
+  if (a === "copyBatch") copy((view.rows || []).map((c) => `${c.caseId.trim() || "case"}\n${narrative(c)}`).join("\n\n"));
+});
+let wd = innerWidth; addEventListener("resize", () => { if ((wd > 760) !== (innerWidth > 760) && S.tab === "one" && view) drawTimeline(); wd = innerWidth; });
+page();
+
+</script></body></html>
